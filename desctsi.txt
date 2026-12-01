@@ -1,0 +1,44 @@
+The SAS System
+
+                                                               
+                                                 mtscn         
+                                                               
+                                            TII        TSI     
+                                                               
+ te                  Mean                 5796.4887   853.9752 
+ nstk                Mean                  364.1704   119.2697 
+ pturn               Mean                    0.3586    -0.9380 
+ pt1                 Mean                    0.5135     0.3690 
+ pt2                 Mean                    0.3367     0.2149 
+ stab1               Mean                    0.4992     0.5705 
+ stab2               Mean                    0.6325     0.7330 
+ block               Mean                    0.2921    -0.4454 
+ lbph                Mean                    0.0792     0.0408 
+ lbpf                Mean                    0.0408     0.0167 
+ aph                 Mean                    0.0155     0.0076 
+ conc                Mean                   31.3983    10.8527 
+ fsize               Mean                    0.8357     1.6608 
+ wamc                Mean                    8.8770     9.2622 
+ wasp                Mean                    0.6189     0.6476 
+ watime              Mean                12665.6464 13804.0008 
+ waprc               Mean                    4.2620     4.6456 
+ pgrow               Mean                   -0.2298    -0.8751 
+ waegr               Mean                    0.1901     0.1654 
+ wasgr               Mean                    0.1296     0.1153 
+ wabta               Mean                    1.0857     0.9958 
+ wastd               Mean                    0.0946     0.0846 
+ value               Mean                   -0.5831    -0.8432 
+ waep                Mean                    0.0329     0.0360 
+ wadp                Mean                    0.0230     0.0226 
+ wabp                Mean                    0.4686     0.4422 
+ fiduc               Mean                   -1.3287    -0.6614 
+ wadup               Mean                    0.1149     0.1289 
+ warate              Mean                    4.2248     4.5394 
+ waped               Mean                    0.8454     0.8739 
+ wade                Mean                    0.4324     0.3746 
+ aprl4               Mean                    0.0150     0.0993 
+ aprg4               Mean                    0.0077    -0.0028 
+ aprl1               Mean                    0.0164     0.0189 
+ aprg1               Mean                   -0.0044    -0.0133 
+ x                   N                   19289.0000 19929.0000 
+                                                               
